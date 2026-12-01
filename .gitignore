@@ -3,3 +3,6 @@ test.ipynb
 stop_condition.ipynb
 error_analysis.ipynb
 fss_data_processing.jl
+RDIM_MODEL_SIMULATIONS.py
+analysis.ipynb
+binder_analysis_ed.ipynb
